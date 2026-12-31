@@ -32,7 +32,7 @@ trait HasTagRenderer
 
     public function renderWebpackLinkTags(
         string $entryName,
-        string $packageName = null,
+        ?string $packageName = null,
         string $entrypointName = '_default'
     ): string {
         return $this->getTagRenderer()

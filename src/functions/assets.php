@@ -9,7 +9,7 @@ use Nip\Container\Container;
  * @return string
  * @noinspection PhpDocMissingThrowsInspection
  */
-function assets_render_scripts_files($entryName, string $packageName = null, string $entrypointName = '_default')
+function assets_render_scripts_files($entryName, ?string $packageName = null, string $entrypointName = '_default')
 {
     return assets_manager()->renderWebpackScriptTags($entryName, $packageName, $entrypointName);
 }
@@ -21,7 +21,7 @@ function assets_render_scripts_files($entryName, string $packageName = null, str
  * @return string
  * @noinspection PhpDocMissingThrowsInspection
  */
-function assets_render_link_files($entryName, string $packageName = null, string $entrypointName = '_default')
+function assets_render_link_files($entryName, ?string $packageName = null, string $entrypointName = '_default')
 {
     return assets_manager()->renderWebpackLinkTags($entryName, $packageName, $entrypointName);
 }
