@@ -26,8 +26,8 @@ class EntrypointLookupFactory
      */
     public static function create(
         string $entrypointJsonPath,
-        CacheItemPoolInterface $cache = null,
-        string $cacheKey = null,
+        ?CacheItemPoolInterface $cache = null,
+        ?string $cacheKey = null,
         bool $strictMode = true
     ) {
         $entrypointLookup = new EntrypointLookup($entrypointJsonPath, $cache, $cacheKey, $strictMode);
